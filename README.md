@@ -20,7 +20,7 @@ Inspired by cyberpunk aesthetics, neon-lit cities, and futuristic interfaces, th
 
 <!-- Add your theme screenshots here -->
 
-![Cyberpunk OS Preview](preview.png)
+<img src="https://github.com/White-Wolf-dv/Cyberpunk-OS/blob/main/screenshot.png">
 
 ## 📥 Installation
 
